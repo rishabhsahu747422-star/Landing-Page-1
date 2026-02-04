@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    display: flex;
+    align-items: center;
+    height: 60px;
+    width: 100%;
+    background-color: white;
+    border-bottom: 2px solid #D78180;
+}
+#nav .cls{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end ;
+    gap: 25px;
+}
+
+#nav h4{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 40px;
+}
+.cls h6{
+    margin-right: 30px;
+    font-size: 20px;
+}
+.cls h6:hover{
+    text-decoration:underline;
+    color: #D78180;
+}
+
+#banner{
+    display: flex;
+    height: calc(100% - 60px);
+}
+#righty{
+    width: 50%;
+    background-color: white;
+    padding-left: 30px;
+}
+
+#righty h1{
+    margin-top: 100px;
+    font-size: 80px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+#righty h1 span{
+    color:#D78180;
+}
+#righty p{
+    font-size: 20px;
+    gap: 20px;
+}
+#righty button{
+    margin-top: 30px;
+    height: 40px;
+    width: 120px;
+    padding: 2px 4px;
+    background-color: #d98a89;
+    border-radius: 0%;
+    border: none;
+    cursor: pointer;
+    border-radius: 13px;
+}
+#righty button:active{
+    scale: 0.98;
+    background-color: #D78180;
+}
+
+#lefty{
+    width: 50%;
+    background: url(https://i.pinimg.com/736x/e5/4d/a0/e54da0f2d4fd2eef7e269d3c14e2cbbf.jpg);
+}
